@@ -1,0 +1,20 @@
+[build-system]
+requires = ["setuptools>=75.3.4"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "log-agent"
+version = "0.1.0"
+description = "Minimal todo CLI for Log Agent."
+readme = "README.md"
+requires-python = ">=3.8"
+dependencies = [
+    "rich>=14.3.4",
+    "typer>=0.20.1",
+]
+
+[project.scripts]
+todo = "log_agent.cli:app"
+
+[tool.setuptools.packages.find]
+where = ["src"]
